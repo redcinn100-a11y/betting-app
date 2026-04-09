@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Betting Pro Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2>📊 Betting Pro Dashboard</h2>
+
+<div class="card">
+  <input id="game" placeholder="Game">
+  <input id="odds" type="number" placeholder="Odds (-150)">
+  <input id="prob" type="number" placeholder="Your Win %">
+  <input id="stake" type="number" placeholder="Stake $">
+  <input id="closing" type="number" placeholder="Closing Odds">
+
+  <select id="result">
+    <option value="pending">Pending</option>
+    <option value="win">Win</option>
+    <option value="loss">Loss</option>
+  </select>
+
+  <button onclick="addBet()">Save Bet</button>
+  <button onclick="loadBets()">Refresh</button>
+</div>
+
+<h3 id="summary"></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Game</th>
+      <th>Odds</th>
+      <th>Prob</th>
+      <th>Stake</th>
+      <th>Result</th>
+      <th>Profit</th>
+      <th>CLV</th>
+    </tr>
+  </thead>
+  <tbody id="betsTable"></tbody>
+</table>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
